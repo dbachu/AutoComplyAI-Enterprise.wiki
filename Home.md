@@ -1,10 +1,4 @@
 Welcome to the AutoComplyAI-Enterprise wiki!
-Perfect — below is a **clean, GitHub Wiki–ready page** (Markdown formatted).
-
-You can copy this directly into:
-
-> `Wiki → New Page → Architecture Overview`
-
 ---
 
 # AutoComplyAI-Enterprise – Architecture & Repository Overview
