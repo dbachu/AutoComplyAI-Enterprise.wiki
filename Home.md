@@ -3,7 +3,7 @@ Welcome to the AutoComplyAI-Enterprise wiki!
 
 # AutoComplyAI-Enterprise – Architecture & Repository Overview
 
-## 📌 Overview
+## Overview
 
 **AutoComplyAI-Enterprise** is an AI-driven phishing detection and compliance intelligence platform designed to deliver enterprise-grade SOC visibility, hybrid threat detection, and compliance mapping.
 
@@ -19,7 +19,7 @@ This is not just a phishing classifier — it is a full security intelligence pi
 
 ---
 
-# 🏗 High-Level Architecture
+# High-Level Architecture
 
 ```
 Frontend (React + Vite)
@@ -45,7 +45,7 @@ PostgreSQL (Persistence Layer)
 
 ---
 
-# 📁 Repository Structure
+#  Repository Structure
 
 ```
 AutoComplyAI-Enterprise/
@@ -62,9 +62,9 @@ AutoComplyAI-Enterprise/
 
 ---
 
-# 🎯 Core Capabilities
+#  Core Capabilities
 
-## 1️⃣ Hybrid Detection Stack
+##  Hybrid Detection Stack
 
 AutoComplyAI uses a multi-layer detection strategy:
 
@@ -80,7 +80,7 @@ This layered approach reduces blind spots and improves detection confidence.
 
 ---
 
-## 2️⃣ AI Agent Orchestrator
+##  AI Agent Orchestrator
 
 The Agent Orchestrator dynamically selects the optimal detection engine based on:
 
@@ -96,7 +96,7 @@ This enables:
 
 ---
 
-## 3️⃣ MITRE & Compliance Mapping
+##  MITRE & Compliance Mapping
 
 Every detection can be mapped to:
 
@@ -112,7 +112,7 @@ The system produces compliance-aware intelligence reports.
 
 ---
 
-## 4️⃣ SOC Dashboard & Analytics
+##  SOC Dashboard & Analytics
 
 The frontend (React + Vite) provides:
 
@@ -127,7 +127,7 @@ This delivers operational visibility and executive-ready reporting.
 
 ---
 
-# 🗄 Persistence Layer
+#  Persistence Layer
 
 PostgreSQL stores:
 
@@ -146,7 +146,7 @@ This ensures:
 
 ---
 
-# 🚀 Deployment & Execution
+#  Deployment & Execution
 
 The platform supports containerized deployment:
 
@@ -178,7 +178,7 @@ http://localhost:8000/docs
 
 ---
 
-# 🧠 Architectural Principles
+#  Architectural Principles
 
 ### AI-Driven Detection Orchestration
 
@@ -210,7 +210,7 @@ Built for Docker/Podman deployment, supporting enterprise scalability and portab
 
 ---
 
-# 🔒 Security & Enterprise Positioning
+#  Security & Enterprise Positioning
 
 AutoComplyAI-Enterprise is designed to:
 
@@ -239,7 +239,7 @@ Potential enterprise enhancements:
 
 ---
 
-# 🏁 Conclusion
+#  Conclusion
 
 AutoComplyAI-Enterprise delivers:
 
