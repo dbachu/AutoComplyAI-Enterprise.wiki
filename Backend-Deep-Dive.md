@@ -1,22 +1,23 @@
-📘 1️⃣ Backend Deep Dive
 
-Overview
+# Backend Deep Dive
 
-The AutoComplyAI backend is built using FastAPI and acts as the core orchestration and intelligence engine of the platform.
+## Overview
+
+The AutoComplyAI backend is built using **FastAPI** and serves as the intelligence core of the platform.
 
 It is responsible for:
 
-Handling scan requests
+* Handling scan requests
+* Managing detection orchestration
+* Executing hybrid detection engines
+* Mapping findings to MITRE & compliance frameworks
+* Persisting structured intelligence data
 
-Managing detection routing
+---
 
-Executing hybrid detection engines
+## High-Level Flow
 
-Mapping results to MITRE & compliance frameworks
-
-Persisting structured intelligence data
-
-Architectural Flow
+```text
 Client Request
     ↓
 FastAPI Route
@@ -29,106 +30,98 @@ Risk Scoring & Normalization
     ↓
 MITRE & Compliance Mapping
     ↓
-Database Persistence
+PostgreSQL Persistence
     ↓
 Structured JSON Response
-Core Components
-1. API Layer (FastAPI)
+```
 
-REST endpoints
+---
 
-Request validation (Pydantic models)
+## Core Components
 
-Structured JSON responses
+### 1. API Layer (FastAPI)
 
-OpenAPI documentation (/docs)
+* REST endpoints
+* Pydantic validation models
+* Structured JSON responses
+* Swagger documentation (`/docs`)
 
 Benefits:
 
-Type safety
+* High performance
+* Async support
+* Automatic OpenAPI generation
+* Clear schema validation
 
-High performance
+---
 
-Built-in Swagger documentation
+### 2. Agent Orchestrator
 
-Async-ready
+The Orchestrator dynamically determines:
 
-2. Agent Orchestrator
+* Which detection engine to invoke
+* Whether hybrid scoring is required
+* How to aggregate outputs
 
-The Orchestrator determines:
+Capabilities:
 
-Which detection engine to invoke
+* Confidence-based routing
+* Fallback logic
+* Multi-engine execution
+* Score normalization
 
-Whether to run hybrid scoring
+---
 
-How to aggregate outputs
+### 3. Risk Scoring Engine
 
-It supports:
+Standardizes scoring across detection engines:
 
-Confidence-based routing
+* Rule weight scoring
+* ML probability normalization
+* LLM contextual confidence scoring
+* Composite risk calculation
 
-Fallback logic
+Ensures consistent severity classification across all detection types.
 
-Multi-engine evaluation
+---
 
-3. Risk Scoring Engine
-
-The backend standardizes risk scoring across engines:
-
-Rule-based weight scoring
-
-ML probability normalization
-
-LLM confidence interpretation
-
-Composite risk score calculation
-
-This ensures consistent severity classification.
-
-4. Mapping Engine
+### 4. Compliance & Threat Mapping Engine
 
 After detection:
 
-Maps findings to MITRE ATT&CK techniques
+* Maps findings to MITRE ATT&CK techniques
+* Aligns detections with ISO/NIST controls
+* Generates compliance-aligned intelligence metadata
 
-Maps findings to ISO/NIST controls
+This bridges Security Operations and Governance.
 
-Generates compliance-aligned intelligence metadata
+---
 
-5. Persistence Layer
+### 5. Persistence Layer
 
-Using PostgreSQL:
+Using PostgreSQL to store:
 
-Stored entities:
+* Scan results
+* Risk scores
+* Engine metadata
+* MITRE mappings
+* Compliance mappings
+* Audit logs
 
-Scan metadata
+Supports:
 
-Detection results
+* Historical analytics
+* Audit traceability
+* Executive reporting
 
-Risk scores
+---
 
-MITRE mappings
+## Backend Design Principles
 
-Compliance mappings
+* API-first architecture
+* Modular orchestration logic
+* Pluggable detection engines
+* Compliance-by-design
+* Enterprise auditability
 
-Audit logs
-
-This supports:
-
-Historical analytics
-
-Reporting
-
-Audit traceability
-
-Backend Design Principles
-
-API-first architecture
-
-Pluggable detection engines
-
-Separation of concerns
-
-Modular routing logic
-
-Enterprise-grade auditability
+---
