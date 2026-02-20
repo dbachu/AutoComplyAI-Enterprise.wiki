@@ -102,12 +102,3 @@ Future possibilities:
 
 ---
 
-# 📄 Page 3: API Reference Overview
-
-# API Reference Overview
-
-## Base URL
-
-```
-http://localhost:8000
-```
